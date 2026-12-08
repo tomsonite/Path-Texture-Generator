@@ -1,0 +1,29 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Path Texture Generator",
+	"Description": "Generate a texture from a spline path and preview it on a plane in the Unreal Editor.",
+	"Category": "Tools & Plugins",
+	"CreatedBy": "Thomas Tenner",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "com.epicgames.launcher://ue/Fab/product/15b644d3-f72a-4630-b7f5-2d33505b4dd5",
+	"FabURL": "com.epicgames.launcher://ue/Fab/product/15b644d3-f72a-4630-b7f5-2d33505b4dd5",
+	"SupportURL": "",
+	"EngineVersion": "5.6.0",
+	"CanContainContent": true,
+	"EnabledByDefault": false,
+	"SupportedTargetPlatforms": ["Win64"],
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "PathTextureGenerator",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64"
+			]
+		}
+	]
+}

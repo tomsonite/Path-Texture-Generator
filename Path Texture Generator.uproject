@@ -1,0 +1,11 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "5.6",
+    "Description": "Fab showcase for Path Texture Generator.",
+    "Plugins": [
+        {
+            "Name": "PathTextureGenerator",
+            "Enabled": true
+        }
+    ]
+}
