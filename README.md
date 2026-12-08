@@ -1,0 +1,2 @@
+# Path Texture Generator
+Path Texture Generator is a free Unreal Engine editor plugin that turns open or closed splines into texture assets and previews them on a plane.  Open Tools → Path Texture Generator and add or select a spline and preview plane. Set the path width, edge feathering, and texture resolution, then click Generate Path Texture. The tool saves the texture to your project and applies it to the plane. Adjust each path’s color, glow, and opacity independently.  Supports Unreal Engine 5.2–5.8 on Windows.
